@@ -1,0 +1,14 @@
+# Dependensi
+node_modules/
+npm-debug.log*
+
+# Basis Data Lokal
+*.db
+*.db-journal
+
+# Konfigurasi Lingkungan & Rahasia
+.env
+
+# Sistem Operasi
+.DS_Store
+Thumbs.db
